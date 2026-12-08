@@ -1,0 +1,6 @@
+export default function RelatedProducts({product, products, onSelect}) {
+ const price=Number(product.price||product.selling_price);
+ const matches=products.filter(p=>p.id!==product.id&&p.status==="available"&&p.listing_type===product.listing_type).map(p=>({p,score:(p.category===product.category?3:0)+(p.condition===product.condition?1:0)-Math.min(2,Math.abs(Math.log((Number(p.price||p.selling_price)||1)/(price||1))))})).sort((a,b)=>b.score-a.score).slice(0,3);
+ if(!matches.length)return null;
+ return <section className="mt-6 border-t border-gray-100 pt-5"><h3 className="font-bold text-lg">You may also like</h3><p className="text-xs text-gray-500 mt-1 mb-3">Suggested by category, condition and price similarity.</p><div className="space-y-2">{matches.map(({p})=><button type="button" key={p.id} onClick={()=>onSelect(p)} className="w-full flex items-center gap-3 text-left border border-gray-100 rounded-xl p-2 hover:bg-emerald-50">{p.image?<img src={p.image} alt="" className="w-14 h-14 rounded-lg object-contain bg-gray-50"/>:<span className="w-14 h-14 bg-gray-100 rounded-lg"/>}<span className="flex-1"><span className="block font-semibold">{p.name}</span><span className="text-emerald-800 text-sm">₹{Number(p.price||p.selling_price).toLocaleString("en-IN")}</span></span><span className="text-xs text-gray-500">{p.condition}</span></button>)}</div></section>;
+}

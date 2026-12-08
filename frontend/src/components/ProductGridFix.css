@@ -1,0 +1,77 @@
+/* ReLoop product grid: fixed media, aligned content and actions. */
+#products article {
+  display: flex !important;
+  flex-direction: column !important;
+  align-self: stretch;
+  height: 100%; min-width: 0;
+  background: #fff;
+  border: 1px solid #e1e8e2;
+  border-radius: 16px;
+  overflow: hidden;
+}
+#products article > div:first-child {
+  position: relative;
+  flex: 0 0 auto;
+  height: auto !important;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #f5f6f2;
+}
+#products article > div:first-child > img,
+#products article > div:first-child > div {
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  display: block;
+  padding: 8px !important;
+  margin: 0 !important;
+  background: #f5f6f2 !important;
+  object-fit: contain !important;
+  object-position: center;
+  box-sizing: border-box;
+}
+#products article > div:first-child > div {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+#products article > div:first-child > span,
+#products article > div:first-child > button { z-index: 1; }
+#products article > div:last-child {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 15px !important;
+  gap: 8px;
+}
+#products article > div:last-child > h3 {
+  font-size: 15px !important;
+  line-height: 1.4 !important;
+  min-height: 2.8em;
+  margin: 0 !important;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+#products article > div:last-child > div { margin-block: 0 !important; flex-wrap: wrap; }
+#products article > div:last-child > p { margin: 0 !important; }
+#products article > div:last-child > button:last-child,
+#products article > div:last-child > a:last-child {
+  margin-top: auto !important;
+  min-height: 43px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 650;
+  padding: 10px 12px !important;
+}
+@media (max-width: 640px) {
+  #products article > div:last-child { padding: 12px !important; }
+  #products article > div:last-child > h3 { font-size: 14px !important; }
+}
