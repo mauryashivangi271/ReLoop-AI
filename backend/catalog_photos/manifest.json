@@ -1,0 +1,392 @@
+[
+  {
+    "product": {
+      "name": "iPhone 5s (Demo)",
+      "description": "Portfolio demonstration listing: iPhone 5s. Sample condition: Excellent. Not a real offer. Illustrative resale price.",
+      "category": "Electronics",
+      "condition": "Excellent",
+      "original_price": 35000,
+      "selling_price": 20300,
+      "listing_type": "sell"
+    },
+    "file": "photo-8810e4cd7445fc7a3650.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/1.webp"
+  },
+  {
+    "product": {
+      "name": "Amazon Echo Plus (Demo)",
+      "description": "Portfolio demonstration listing: Amazon Echo Plus. Sample condition: Like New. Not a real offer. Illustrative resale price.",
+      "category": "Electronics",
+      "condition": "Like New",
+      "original_price": 6500,
+      "selling_price": 4750,
+      "listing_type": "sell"
+    },
+    "file": "photo-8bfe4746f4321b1c82f7.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp"
+  },
+  {
+    "product": {
+      "name": "iPhone 6 (Demo)",
+      "description": "Portfolio demonstration listing: iPhone 6. Sample condition: Good. Not a real offer. Illustrative resale price.",
+      "category": "Electronics",
+      "condition": "Good",
+      "original_price": 48000,
+      "selling_price": 23500,
+      "listing_type": "sell"
+    },
+    "file": "photo-942868777f3364123cad.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/1.webp"
+  },
+  {
+    "product": {
+      "name": "Apple Airpods (Demo)",
+      "description": "Portfolio demonstration listing: Apple Airpods. Sample condition: Excellent. Not a real offer. Illustrative daily rental rate.",
+      "category": "Electronics",
+      "condition": "Excellent",
+      "original_price": 4500,
+      "selling_price": 100,
+      "listing_type": "rent"
+    },
+    "file": "photo-0cff090c898424d47127.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp"
+  },
+  {
+    "product": {
+      "name": "iPhone 13 Pro (Demo)",
+      "description": "Portfolio demonstration listing: iPhone 13 Pro. Sample condition: Fair. Not a real offer. Illustrative reference value for exchange.",
+      "category": "Electronics",
+      "condition": "Fair",
+      "original_price": 8000,
+      "selling_price": 3050,
+      "listing_type": "exchange"
+    },
+    "file": "photo-216d0c5d2bffed002a46.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp"
+  },
+  {
+    "product": {
+      "name": "Apple MacBook Pro 14 Inch Space Grey (Demo)",
+      "description": "Portfolio demonstration listing: Apple MacBook Pro 14 Inch Space Grey. Sample condition: Excellent. Not a real offer. Illustrative resale price.",
+      "category": "Laptops",
+      "condition": "Excellent",
+      "original_price": 42000,
+      "selling_price": 24350,
+      "listing_type": "sell"
+    },
+    "file": "photo-55da6f596f6b261fcc64.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp"
+  },
+  {
+    "product": {
+      "name": "Asus Zenbook Pro Dual Screen Laptop (Demo)",
+      "description": "Portfolio demonstration listing: Asus Zenbook Pro Dual Screen Laptop. Sample condition: Like New. Not a real offer. Illustrative resale price.",
+      "category": "Laptops",
+      "condition": "Like New",
+      "original_price": 65000,
+      "selling_price": 47450,
+      "listing_type": "sell"
+    },
+    "file": "photo-8dff3d70aa5fd0c32812.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp"
+  },
+  {
+    "product": {
+      "name": "Huawei Matebook X Pro (Demo)",
+      "description": "Portfolio demonstration listing: Huawei Matebook X Pro. Sample condition: Good. Not a real offer. Illustrative resale price.",
+      "category": "Laptops",
+      "condition": "Good",
+      "original_price": 55000,
+      "selling_price": 26950,
+      "listing_type": "sell"
+    },
+    "file": "photo-b0f58e0a795347d7892d.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/1.webp"
+  },
+  {
+    "product": {
+      "name": "Lenovo Yoga 920 (Demo)",
+      "description": "Portfolio demonstration listing: Lenovo Yoga 920. Sample condition: Excellent. Not a real offer. Illustrative daily rental rate.",
+      "category": "Laptops",
+      "condition": "Excellent",
+      "original_price": 85000,
+      "selling_price": 2100,
+      "listing_type": "rent"
+    },
+    "file": "photo-f81e0fc8dda698fff9b8.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp"
+  },
+  {
+    "product": {
+      "name": "New DELL XPS 13 9300 Laptop (Demo)",
+      "description": "Portfolio demonstration listing: New DELL XPS 13 9300 Laptop. Sample condition: Fair. Not a real offer. Illustrative reference value for exchange.",
+      "category": "Laptops",
+      "condition": "Fair",
+      "original_price": 38000,
+      "selling_price": 14450,
+      "listing_type": "exchange"
+    },
+    "file": "photo-88e503ee86b2af496168.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp"
+  },
+  {
+    "product": {
+      "name": "Annibale Colombo Bed (Demo)",
+      "description": "Portfolio demonstration listing: Annibale Colombo Bed. Sample condition: Excellent. Not a real offer. Illustrative resale price.",
+      "category": "Furniture",
+      "condition": "Excellent",
+      "original_price": 9500,
+      "selling_price": 5500,
+      "listing_type": "sell"
+    },
+    "file": "photo-734381aba6bb78c3f1d6.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp"
+  },
+  {
+    "product": {
+      "name": "Decoration Swing (Demo)",
+      "description": "Portfolio demonstration listing: Decoration Swing. Sample condition: Like New. Not a real offer. Illustrative resale price.",
+      "category": "Furniture",
+      "condition": "Like New",
+      "original_price": 7000,
+      "selling_price": 5100,
+      "listing_type": "sell"
+    },
+    "file": "photo-da0b6b9fa1467939b203.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/1.webp"
+  },
+  {
+    "product": {
+      "name": "Annibale Colombo Sofa (Demo)",
+      "description": "Portfolio demonstration listing: Annibale Colombo Sofa. Sample condition: Good. Not a real offer. Illustrative resale price.",
+      "category": "Furniture",
+      "condition": "Good",
+      "original_price": 11000,
+      "selling_price": 5400,
+      "listing_type": "sell"
+    },
+    "file": "photo-e836afe501a560e58cb4.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp"
+  },
+  {
+    "product": {
+      "name": "Family Tree Photo Frame (Demo)",
+      "description": "Portfolio demonstration listing: Family Tree Photo Frame. Sample condition: Excellent. Not a real offer. Illustrative daily rental rate.",
+      "category": "Furniture",
+      "condition": "Excellent",
+      "original_price": 8500,
+      "selling_price": 200,
+      "listing_type": "rent"
+    },
+    "file": "photo-387adfab9ecc5f7ec50f.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/1.webp"
+  },
+  {
+    "product": {
+      "name": "Bedside Table African Cherry (Demo)",
+      "description": "Portfolio demonstration listing: Bedside Table African Cherry. Sample condition: Fair. Not a real offer. Illustrative reference value for exchange.",
+      "category": "Furniture",
+      "condition": "Fair",
+      "original_price": 4500,
+      "selling_price": 1700,
+      "listing_type": "exchange"
+    },
+    "file": "photo-bda123b9cc9eb6d149cc.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp"
+  },
+  {
+    "product": {
+      "name": "Blue Women's Handbag (Demo)",
+      "description": "Portfolio demonstration listing: Blue Women's Handbag. Sample condition: Excellent. Not a real offer. Illustrative resale price.",
+      "category": "Fashion",
+      "condition": "Excellent",
+      "original_price": 1800,
+      "selling_price": 1050,
+      "listing_type": "sell"
+    },
+    "file": "photo-7b26002b1a6a181682e3.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/1.webp"
+  },
+  {
+    "product": {
+      "name": "Blue & Black Check Shirt (Demo)",
+      "description": "Portfolio demonstration listing: Blue & Black Check Shirt. Sample condition: Like New. Not a real offer. Illustrative resale price.",
+      "category": "Fashion",
+      "condition": "Like New",
+      "original_price": 1900,
+      "selling_price": 1400,
+      "listing_type": "sell"
+    },
+    "file": "photo-bd63d11951771a4e5c79.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/1.webp"
+  },
+  {
+    "product": {
+      "name": "Black Women's Gown (Demo)",
+      "description": "Portfolio demonstration listing: Black Women's Gown. Sample condition: Good. Not a real offer. Illustrative resale price.",
+      "category": "Fashion",
+      "condition": "Good",
+      "original_price": 3200,
+      "selling_price": 1550,
+      "listing_type": "sell"
+    },
+    "file": "photo-1dd0de30131c1b10ed68.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/1.webp"
+  },
+  {
+    "product": {
+      "name": "Nike Air Jordan 1 Red And Black (Demo)",
+      "description": "Portfolio demonstration listing: Nike Air Jordan 1 Red And Black. Sample condition: Excellent. Not a real offer. Illustrative resale price.",
+      "category": "Fashion",
+      "condition": "Excellent",
+      "original_price": 5500,
+      "selling_price": 3500,
+      "listing_type": "sell"
+    },
+    "file": "photo-2e25166e63ebed76328b.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/1.webp"
+  },
+  {
+    "product": {
+      "name": "Black & Brown Slipper (Demo)",
+      "description": "Portfolio demonstration listing: Black & Brown Slipper. Sample condition: Fair. Not a real offer. Illustrative reference value for exchange.",
+      "category": "Fashion",
+      "condition": "Fair",
+      "original_price": 4000,
+      "selling_price": 1500,
+      "listing_type": "exchange"
+    },
+    "file": "photo-533ff7c889f00678885e.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/1.webp"
+  },
+  {
+    "product": {
+      "name": "American Football (Demo)",
+      "description": "Portfolio demonstration listing: American Football. Sample condition: Excellent. Not a real offer. Illustrative resale price.",
+      "category": "Other",
+      "condition": "Excellent",
+      "original_price": 1500,
+      "selling_price": 850,
+      "listing_type": "sell"
+    },
+    "file": "photo-4c34538474ce86a9c766.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/1.webp"
+  },
+  {
+    "product": {
+      "name": "Bamboo Spatula (Demo)",
+      "description": "Portfolio demonstration listing: Bamboo Spatula. Sample condition: Like New. Not a real offer. Illustrative resale price.",
+      "category": "Other",
+      "condition": "Like New",
+      "original_price": 2500,
+      "selling_price": 1800,
+      "listing_type": "sell"
+    },
+    "file": "photo-405ca75bbc3d920be45b.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp"
+  },
+  {
+    "product": {
+      "name": "Baseball Ball (Demo)",
+      "description": "Portfolio demonstration listing: Baseball Ball. Sample condition: Good. Not a real offer. Illustrative resale price.",
+      "category": "Other",
+      "condition": "Good",
+      "original_price": 2400,
+      "selling_price": 1200,
+      "listing_type": "sell"
+    },
+    "file": "photo-5081c254889de82bd247.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/1.webp"
+  },
+  {
+    "product": {
+      "name": "Black Aluminium Cup (Demo)",
+      "description": "Portfolio demonstration listing: Black Aluminium Cup. Sample condition: Excellent. Not a real offer. Illustrative daily rental rate.",
+      "category": "Other",
+      "condition": "Excellent",
+      "original_price": 950,
+      "selling_price": 50,
+      "listing_type": "rent"
+    },
+    "file": "photo-68cf65852636d4af787a.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp"
+  },
+  {
+    "product": {
+      "name": "Baseball Glove (Demo)",
+      "description": "Portfolio demonstration listing: Baseball Glove. Sample condition: Fair. Not a real offer. Illustrative reference value for exchange.",
+      "category": "Other",
+      "condition": "Fair",
+      "original_price": 1600,
+      "selling_price": 600,
+      "listing_type": "exchange"
+    },
+    "file": "photo-79a2479687073e5fe389.jpg",
+    "source": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/1.webp"
+  },
+  {
+    "product": {
+      "name": "Python Crash Course (Demo)",
+      "description": "Portfolio demonstration listing: Python Crash Course. Sample condition: Excellent. Not a real offer. Illustrative resale price.",
+      "category": "Books",
+      "condition": "Excellent",
+      "original_price": 2800,
+      "selling_price": 1600,
+      "listing_type": "sell"
+    },
+    "file": "photo-9f50c284d605ecda43b3.jpg",
+    "source": "https://covers.openlibrary.org/b/isbn/9781718502703-L.jpg?default=false"
+  },
+  {
+    "product": {
+      "name": "Atomic Habits (Demo)",
+      "description": "Portfolio demonstration listing: Atomic Habits. Sample condition: Like New. Not a real offer. Illustrative resale price.",
+      "category": "Books",
+      "condition": "Like New",
+      "original_price": 900,
+      "selling_price": 650,
+      "listing_type": "sell"
+    },
+    "file": "photo-3e55312c27139b29395c.jpg",
+    "source": "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg?default=false"
+  },
+  {
+    "product": {
+      "name": "The Psychology of Money (Demo)",
+      "description": "Portfolio demonstration listing: The Psychology of Money. Sample condition: Good. Not a real offer. Illustrative resale price.",
+      "category": "Books",
+      "condition": "Good",
+      "original_price": 700,
+      "selling_price": 350,
+      "listing_type": "sell"
+    },
+    "file": "photo-592c1ae1eb167676dc36.jpg",
+    "source": "https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg?default=false"
+  },
+  {
+    "product": {
+      "name": "Clean Code (Demo)",
+      "description": "Portfolio demonstration listing: Clean Code. Sample condition: Excellent. Not a real offer. Illustrative resale price.",
+      "category": "Books",
+      "condition": "Excellent",
+      "original_price": 2600,
+      "selling_price": 1650,
+      "listing_type": "sell"
+    },
+    "file": "photo-0159a8412c872371d629.jpg",
+    "source": "https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg?default=false"
+  },
+  {
+    "product": {
+      "name": "The Pragmatic Programmer (Demo)",
+      "description": "Portfolio demonstration listing: The Pragmatic Programmer. Sample condition: Fair. Not a real offer. Illustrative reference value for exchange.",
+      "category": "Books",
+      "condition": "Fair",
+      "original_price": 3500,
+      "selling_price": 1350,
+      "listing_type": "exchange"
+    },
+    "file": "photo-573043d8622ce6caace9.jpg",
+    "source": "https://covers.openlibrary.org/b/isbn/9780135957059-M.jpg?default=false"
+  }
+]

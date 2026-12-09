@@ -75,3 +75,11 @@
   #products article > div:last-child { padding: 12px !important; }
   #products article > div:last-child > h3 { font-size: 14px !important; }
 }
+
+/* Catalog polish: aligned product actions without vertical card movement. */
+#products article { transform: none !important; }
+#products article:hover { transform: none !important; }
+#products article > div:first-child > img { padding: 0 !important; background: #f5f6f2 !important; }
+#products article > div:last-child { flex: 1 1 auto !important; }
+#products article > div:last-child > button:last-child,
+#products article > div:last-child > a:last-child { margin-top: auto !important; flex-shrink: 0; }
